@@ -269,7 +269,7 @@ a.glass-card:hover {
     box-shadow: 0 15px 30px rgba(139, 92, 246, 0.5);
 }
 
-#themeToggle {
+#themeToggle, #mobileMenuBtn {
     min-width: 44px;
 }
 
@@ -281,8 +281,9 @@ a.glass-card:hover {
     .utility-btn {
         height: 34px; /* Slightly smaller on mobile but still consistent */
     }
-    #themeToggle {
+    #themeToggle, #mobileMenuBtn {
         width: 40px;
+        min-width: 40px;
     }
     #rtlToggle, #dashboardRtlToggle {
         padding: 0 10px;
@@ -497,7 +498,7 @@ nav a.group::after, footer a.group::after {
     background-color: rgba(255, 255, 255, 0.05) !important;
 }
 
-.dark i:not(.gradient-text) {
+.dark i:not(.gradient-text):not(:hover) {
     color: inherit;
 }
 

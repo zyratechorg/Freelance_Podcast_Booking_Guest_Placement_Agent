@@ -47,8 +47,8 @@
                     <button id="rtlToggle" class="utility-btn" title="Toggle RTL">
                         RTL
                     </button>
-                    <a href="login.html" class="px-5 py-2 bg-primary text-white rounded-full hover:bg-opacity-90 transition-all shadow-lg shadow-primary/20 text-sm xl:text-base font-bold whitespace-nowrap">Login</a>
-                    <button id="mobileMenuBtn" class="xl:hidden utility-btn px-2 ml-1">
+                    <a href="login.html" class="hidden xl:inline-block px-5 py-2 bg-primary text-white rounded-full hover:bg-opacity-90 transition-all shadow-lg shadow-primary/20 text-sm xl:text-base font-bold whitespace-nowrap">Login</a>
+                    <button id="mobileMenuBtn" class="xl:hidden utility-btn ml-1">
                         <i class="fas fa-bars text-2xl text-slate-600 dark:text-slate-300"></i>
                     </button>
                 </div>
@@ -71,8 +71,8 @@
     <!-- Contact Hero -->
     <header class="relative pt-40 pb-20 overflow-hidden">
         <div class="absolute inset-0 z-0">
-            <img src="../contact_hero_bg_1778571050000_1778571661455.png" alt="Background" class="w-full h-full object-cover">
-            <div class="absolute inset-0 bg-slate-50/40 dark:bg-darkBg/80"></div>
+            <img src="../contact_hero_bg.png" alt="Background" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-slate-50/80 dark:bg-darkBg/80"></div>
         </div>
         <div class="max-w-7xl mx-auto px-4 text-center reveal relative z-10">
             <h1 class="text-5xl md:text-7xl font-black mb-6">Let's <span class="gradient-text">Connect</span></h1>
@@ -98,7 +98,7 @@
                     <div class="space-y-6 mb-10">
                         <div class="flex items-center space-x-4 rtl:space-x-reverse">
                             <div class="w-12 h-12 bg-green-500/10 rounded-xl flex items-center justify-center text-green-500 shrink-0">
-                                <i class="fas fa-shield-check text-xl"></i>
+                                <i class="fas fa-shield-halved text-xl"></i>
                             </div>
                             <div>
                                 <h4 class="font-bold text-sm dark:text-white">100% Placement Guarantee</h4>
@@ -152,12 +152,12 @@
                         <div class="absolute -bottom-24 -left-24 w-48 h-48 bg-secondary/10 rounded-full blur-3xl"></div>
                         
                         <div class="relative z-10">
-                            <div class="flex items-center justify-between mb-8 pb-6 border-b border-slate-200 dark:border-white/5">
+                            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-slate-200 dark:border-white/5">
                                 <div>
                                     <h3 class="text-2xl font-bold dark:text-white">Schedule Your Call</h3>
                                     <p class="text-xs text-slate-500">Select your preferences below to secure a direct slot</p>
                                 </div>
-                                <span class="px-3.5 py-1.5 bg-green-500/10 text-green-500 text-[10px] font-black uppercase rounded-lg">Online Slots Available</span>
+                                <span class="self-start sm:self-auto px-3.5 py-1.5 bg-green-500/10 text-green-500 text-[10px] font-black uppercase rounded-lg whitespace-nowrap">Online Slots Available</span>
                             </div>
 
                             <form class="space-y-6">
@@ -206,11 +206,12 @@
                     </div>
                 </div>
             </div>
+        </div>
             
-            <!-- Quick Connect Options (Direct Inquiry / LinkedIn) -->
+        <!-- Quick Connect Options (Direct Inquiry / LinkedIn) -->
             <div class="grid md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-slate-200 dark:border-white/5 reveal">
                 <!-- Card 1: Direct Email -->
-                <div class="glass-card p-6 rounded-3xl flex items-start space-x-4 rtl:space-x-reverse shadow-sm border border-slate-200 dark:border-white/10 hover:border-primary/50 transition-all duration-300">
+                <div class="glass-card p-6 rounded-3xl flex flex-col sm:flex-row items-start space-y-4 sm:space-y-0 sm:space-x-4 rtl:sm:space-x-reverse shadow-sm border border-slate-200 dark:border-white/10 hover:border-primary/50 transition-all duration-300">
                     <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary shrink-0">
                         <i class="fas fa-envelope text-lg"></i>
                     </div>
@@ -221,7 +222,7 @@
                     </div>
                 </div>
                 <!-- Card 2: LinkedIn -->
-                <div class="glass-card p-6 rounded-3xl flex items-start space-x-4 rtl:space-x-reverse shadow-sm border border-slate-200 dark:border-white/10 hover:border-blue-500/50 transition-all duration-300">
+                <div class="glass-card p-6 rounded-3xl flex flex-col sm:flex-row items-start space-y-4 sm:space-y-0 sm:space-x-4 rtl:sm:space-x-reverse shadow-sm border border-slate-200 dark:border-white/10 hover:border-blue-500/50 transition-all duration-300">
                     <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-500 shrink-0">
                         <i class="fab fa-linkedin-in text-lg"></i>
                     </div>
@@ -232,7 +233,7 @@
                     </div>
                 </div>
                 <!-- Card 3: Follow My Insights -->
-                <div class="glass-card p-6 rounded-3xl flex items-start space-x-4 rtl:space-x-reverse shadow-sm border border-slate-200 dark:border-white/10 hover:border-secondary/50 transition-all duration-300">
+                <div class="glass-card p-6 rounded-3xl flex flex-col sm:flex-row items-start space-y-4 sm:space-y-0 sm:space-x-4 rtl:sm:space-x-reverse shadow-sm border border-slate-200 dark:border-white/10 hover:border-secondary/50 transition-all duration-300">
                     <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center text-secondary shrink-0">
                         <i class="fas fa-share-nodes text-lg"></i>
                     </div>
@@ -251,8 +252,9 @@
                             </a>
                         </div>
                     </div>
-                </div>
             </div>
+        </div>
+    </section>
 
     <!-- Location Map -->
     <section class="reveal">

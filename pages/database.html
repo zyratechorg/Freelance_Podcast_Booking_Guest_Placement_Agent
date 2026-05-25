@@ -47,8 +47,8 @@
                     <button id="rtlToggle" class="utility-btn" title="Toggle RTL">
                         RTL
                     </button>
-                    <a href="login.html" class="px-5 py-2 bg-primary text-white rounded-full hover:bg-opacity-90 transition-all shadow-lg shadow-primary/20 text-sm xl:text-base font-bold whitespace-nowrap">Login</a>
-                    <button id="mobileMenuBtn" class="xl:hidden utility-btn px-2 ml-1">
+                    <a href="login.html" class="hidden xl:inline-block px-5 py-2 bg-primary text-white rounded-full hover:bg-opacity-90 transition-all shadow-lg shadow-primary/20 text-sm xl:text-base font-bold whitespace-nowrap">Login</a>
+                    <button id="mobileMenuBtn" class="xl:hidden utility-btn ml-1">
                         <i class="fas fa-bars text-2xl text-slate-600 dark:text-slate-300"></i>
                     </button>
                 </div>
@@ -68,9 +68,16 @@
         </div>
     </nav>
 
-    <header class="pt-40 pb-16 text-center reveal">
-        <h1 class="text-4xl font-bold mb-4">Podcast <span class="gradient-text">Database</span></h1>
-        <p class="text-slate-500">Access my database of 50,000+ top-tier podcasts for your next appearance.</p>
+    <!-- Podcast Database Hero -->
+    <header class="relative pt-40 pb-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="../podcast_hero_studio_1778566194683.png" alt="Background" class="w-full h-full object-cover object-top">
+            <div class="absolute inset-0 bg-slate-50/80 dark:bg-darkBg/80"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 text-center reveal relative z-10">
+            <h1 class="text-5xl md:text-7xl font-black mb-6">Podcast <span class="gradient-text">Database</span></h1>
+            <p class="text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">Access my database of 50,000+ top-tier podcasts for your next appearance.</p>
+        </div>
     </header>
 
     <section class="py-12">
@@ -132,8 +139,7 @@
                         <button class="px-4 py-2 bg-secondary text-white text-xs font-bold rounded-lg hover:bg-secondary/90 transition-colors">Join Waitlist</button>
                     </div>
                 </div>
-                <!-- Podcast 3 -->
-                <div class="glass-card p-6 rounded-3xl reveal delay-200">
+                <div class="glass-card p-6 rounded-3xl reveal delay-200 md:col-span-2 md:mx-auto md:max-w-[calc(50%-1rem)] lg:col-span-1 lg:mx-0 w-full">
                     <div class="relative mb-6">
                         <img src="../podcast_interview_scene.png" alt="Podcast" class="w-full h-48 object-cover rounded-2xl">
                         <span class="absolute top-4 right-4 px-3 py-1 bg-green-500 text-white text-[10px] font-bold rounded-full">OPEN</span>
